@@ -1,0 +1,22 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #111;
+  color: white;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+video {
+  width: 70%;
+  border-radius: 10px;
+}
+
+button {
+  margin: 20px;
+  padding: 10px 20px;
+  font-size: 18px;
+}
